@@ -13201,5 +13201,113 @@ export default [
   "emoji": "💄",
   "desc": "Sunday self-care ka regular.",
   "addedOn": "2026-11-28"
+ },
+ {
+  "code": "8901058004809",
+  "brand": "Nestle nutrition",
+  "name": "Nestle classic",
+  "img": "https://images.openfoodfacts.org/images/products/890/105/800/4809/front_en.19.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 19,
+  "emoji": "🛒",
+  "desc": "Baantne ke liye tha. Ab nahi hai.",
+  "addedOn": "2026-11-29"
+ },
+ {
+  "code": "8906033741465",
+  "brand": "McVitie's",
+  "name": "Mcvitites 959 G",
+  "img": "https://images.openfoodfacts.org/images/products/890/603/374/1465/front_en.30.400.jpg",
+  "qty": "959.1g",
+  "cat": "snacks",
+  "price": 24,
+  "emoji": "🛒",
+  "desc": "Dunk karo. Toota to aapki galti.",
+  "addedOn": "2026-11-29"
+ },
+ {
+  "code": "5000159567435",
+  "brand": "Bounty M",
+  "name": "Bounty Coconut Bar",
+  "img": "https://images.openfoodfacts.org/images/products/500/015/956/7435/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 13,
+  "emoji": "🛒",
+  "desc": "Baantne ke liye tha. Ab nahi hai.",
+  "addedOn": "2026-11-29"
+ },
+ {
+  "code": "8904281903307",
+  "brand": "Sweccha",
+  "name": "Turmeric powder",
+  "img": "https://images.openfoodfacts.org/images/products/890/428/190/3307/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 32,
+  "emoji": "🛒",
+  "desc": "Roz ki list mein chupke se aa jaata hai.",
+  "addedOn": "2026-11-29"
+ },
+ {
+  "code": "8901751800265",
+  "brand": "Cycle",
+  "name": "Om Shanthi Pure Turmeric",
+  "img": "https://images.openfoodfacts.org/images/products/890/175/180/0265/front_en.3.400.jpg",
+  "qty": "50g",
+  "cat": "grocery",
+  "price": 38,
+  "emoji": "🛒",
+  "desc": "Kirana list ka regular member.",
+  "addedOn": "2026-11-29"
+ },
+ {
+  "code": "8904137451099",
+  "brand": "chukde",
+  "name": "Javitri",
+  "img": "https://images.openfoodfacts.org/images/products/890/413/745/1099/front_en.5.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 29,
+  "emoji": "🛒",
+  "desc": "Zaroorat padegi. Aaj ya kal.",
+  "addedOn": "2026-11-29"
+ },
+ {
+  "code": "8901719133893",
+  "brand": "Parle",
+  "name": "Full Toss Tangy Tomato",
+  "img": "https://images.openfoodfacts.org/images/products/890/171/913/3893/front_en.6.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 37,
+  "emoji": "🛒",
+  "desc": "Ghar mein rakhne wali cheez.",
+  "addedOn": "2026-11-29"
+ },
+ {
+  "code": "8906084414196",
+  "brand": "MOM (Meal of the Moment)",
+  "name": "MOM Roasted Makhana Cheddar Cheese",
+  "img": "https://images.openfoodfacts.org/images/products/890/608/441/4196/front_en.10.400.jpg",
+  "qty": "64 g",
+  "cat": "snacks",
+  "price": 24,
+  "emoji": "🥛",
+  "desc": "Sabzi ka hero. Bina iske kuch nahi.",
+  "addedOn": "2026-11-29"
+ },
+ {
+  "code": "0806360251003",
+  "brand": "Lotus Herbals",
+  "name": "Apriscrub Fresh Apricot Scrub",
+  "img": "https://images.openbeautyfacts.org/images/products/080/636/025/1003/front_en.7.400.jpg",
+  "qty": "Std pack",
+  "cat": "beauty",
+  "price": 171,
+  "emoji": "💄",
+  "desc": "Sunday self-care ka regular.",
+  "addedOn": "2026-11-29"
  }
 ]
