@@ -13309,5 +13309,53 @@ export default [
   "emoji": "💄",
   "desc": "Sunday self-care ka regular.",
   "addedOn": "2026-11-29"
+ },
+ {
+  "code": "8901414016415",
+  "brand": "bikano",
+  "name": "All Time Mixture",
+  "img": "https://images.openfoodfacts.org/images/products/890/141/401/6415/front_en.12.400.jpg",
+  "qty": "1kg",
+  "cat": "snacks",
+  "price": 144,
+  "emoji": "🛒",
+  "desc": "Chhota packet lena tha. Bada le aaye.",
+  "addedOn": "2026-11-30"
+ },
+ {
+  "code": "8906009532998",
+  "brand": "RiteBite",
+  "name": "Nutrition Bar",
+  "img": "https://images.openfoodfacts.org/images/products/890/600/953/2998/front_en.13.400.jpg",
+  "qty": "40g",
+  "cat": "grocery",
+  "price": 31,
+  "emoji": "🛒",
+  "desc": "Healthy khane ka irada. Shuruaat yahin se.",
+  "addedOn": "2026-11-30"
+ },
+ {
+  "code": "8939123041190",
+  "brand": "nat habit",
+  "name": "Fresh Natural Shampoo",
+  "img": "https://images.openbeautyfacts.org/images/products/893/912/304/1190/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "beauty",
+  "price": 521,
+  "emoji": "💄",
+  "desc": "Dressing table pe jagah pakki.",
+  "addedOn": "2026-11-30"
+ },
+ {
+  "code": "8994993018840",
+  "brand": "L'Oréal Paris",
+  "name": "Glycolic-Bright Dark Spot Brightening Serum",
+  "img": "https://images.openbeautyfacts.org/images/products/899/499/301/8840/front_en.6.400.jpg",
+  "qty": "Std pack",
+  "cat": "beauty",
+  "price": 371,
+  "emoji": "💄",
+  "desc": "Sunday self-care ka regular.",
+  "addedOn": "2026-11-30"
  }
 ]
