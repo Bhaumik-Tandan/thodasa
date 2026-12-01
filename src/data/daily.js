@@ -13357,5 +13357,101 @@ export default [
   "emoji": "💄",
   "desc": "Sunday self-care ka regular.",
   "addedOn": "2026-11-30"
+ },
+ {
+  "code": "8906112662414",
+  "brand": "True Elements",
+  "name": "Rolled oats",
+  "img": "https://images.openfoodfacts.org/images/products/890/611/266/2414/front_en.16.400.jpg",
+  "qty": "500 g",
+  "cat": "grocery",
+  "price": 100,
+  "emoji": "🥣",
+  "desc": "Healthy khane ka irada. Shuruaat yahin se.",
+  "addedOn": "2026-12-01"
+ },
+ {
+  "code": "8906112662803",
+  "brand": "True Elements",
+  "name": "Muesli",
+  "img": "https://images.openfoodfacts.org/images/products/890/611/266/2803/front_en.23.400.jpg",
+  "qty": "1 Kg",
+  "cat": "grocery",
+  "price": 233,
+  "emoji": "🛒",
+  "desc": "Subah ki jaldi mein sabse aasan option.",
+  "addedOn": "2026-12-01"
+ },
+ {
+  "code": "8906113490719",
+  "brand": "tata",
+  "name": "Soulful choco",
+  "img": "https://images.openfoodfacts.org/images/products/890/611/349/0719/front_en.4.400.jpg",
+  "qty": "24g",
+  "cat": "grocery",
+  "price": 201,
+  "emoji": "🛒",
+  "desc": "Mood kharab ho to yahi kaam aata hai.",
+  "addedOn": "2026-12-01"
+ },
+ {
+  "code": "21078900350006001711",
+  "brand": "Sri Krishna Sweets",
+  "name": "Kaju Rabi Fills",
+  "img": "https://images.openfoodfacts.org/images/products/210/789/003/50006001711/front_en.5.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 37,
+  "emoji": "🛒",
+  "desc": "Ghar mein rakhne wali cheez.",
+  "addedOn": "2026-12-01"
+ },
+ {
+  "code": "8906164162047",
+  "brand": "Hoppin'",
+  "name": "Watermelon Pop",
+  "img": "https://images.openfoodfacts.org/images/products/890/616/416/2047/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 19,
+  "emoji": "🥤",
+  "desc": "Zaroorat padegi. Aaj ya kal.",
+  "addedOn": "2026-12-01"
+ },
+ {
+  "code": "6917489453125",
+  "brand": "Bonfire",
+  "name": "Fruit mallows",
+  "img": "https://images.openfoodfacts.org/images/products/691/748/945/3125/front_en.3.400.jpg",
+  "qty": "20g",
+  "cat": "snacks",
+  "price": 11,
+  "emoji": "🛒",
+  "desc": "Zaroorat padegi. Aaj ya kal.",
+  "addedOn": "2026-12-01"
+ },
+ {
+  "code": "8901741000927",
+  "brand": "Wai Wai",
+  "name": "Instant noodles",
+  "img": "https://images.openfoodfacts.org/images/products/890/174/100/0927/front_fr.4.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 19,
+  "emoji": "🍜",
+  "desc": "Hostel survival kit ka item number one.",
+  "addedOn": "2026-12-01"
+ },
+ {
+  "code": "8901058000191",
+  "brand": "Maggi",
+  "name": "Family Fun Pack",
+  "img": "https://images.openfoodfacts.org/images/products/890/105/800/0191/front_en.4.400.jpg",
+  "qty": "560g",
+  "cat": "snacks",
+  "price": 48,
+  "emoji": "🛒",
+  "desc": "Raat ke barah baje ki bhookh ka jawab.",
+  "addedOn": "2026-12-01"
  }
 ]
