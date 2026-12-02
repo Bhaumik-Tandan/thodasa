@@ -13453,5 +13453,113 @@ export default [
   "emoji": "🛒",
   "desc": "Raat ke barah baje ki bhookh ka jawab.",
   "addedOn": "2026-12-01"
+ },
+ {
+  "code": "8901786120505",
+  "brand": "Everest",
+  "name": "Kitchen King Masala",
+  "img": "https://images.openfoodfacts.org/images/products/890/178/612/0505/front_en.12.400.jpg",
+  "qty": "50g",
+  "cat": "grocery",
+  "price": 98,
+  "emoji": "🛒",
+  "desc": "Kirana list ka regular member.",
+  "addedOn": "2026-12-02"
+ },
+ {
+  "code": "8901030456381",
+  "brand": "brooke bond",
+  "name": "Taaza tea",
+  "img": "https://images.openfoodfacts.org/images/products/890/103/045/6381/front_en.6.400.jpg",
+  "qty": "250g",
+  "cat": "snacks",
+  "price": 133,
+  "emoji": "☕",
+  "desc": "Kadak, meethi, aur bilkul abhi.",
+  "addedOn": "2026-12-02"
+ },
+ {
+  "code": "8901262152952",
+  "brand": "Amul",
+  "name": "Protein Buttermilk",
+  "img": "https://images.openfoodfacts.org/images/products/890/126/215/2952/front_en.27.400.jpg",
+  "qty": "200 ml",
+  "cat": "grocery",
+  "price": 48,
+  "emoji": "🥛",
+  "desc": "Dopahar ke khane ke baad. Neend guarantee.",
+  "addedOn": "2026-12-02"
+ },
+ {
+  "code": "8906120100373",
+  "brand": "Farmley",
+  "name": "Broken Walnuts",
+  "img": "https://images.openfoodfacts.org/images/products/890/612/010/0373/front_en.5.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 51,
+  "emoji": "🛒",
+  "desc": "Ghar mein rakhne wali cheez.",
+  "addedOn": "2026-12-02"
+ },
+ {
+  "code": "8906112667068",
+  "brand": "True Elements",
+  "name": "Californian Almonds",
+  "img": "https://images.openfoodfacts.org/images/products/890/611/266/7068/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 56,
+  "emoji": "🛒",
+  "desc": "Roz ki list mein chupke se aa jaata hai.",
+  "addedOn": "2026-12-02"
+ },
+ {
+  "code": "8906081120212",
+  "brand": "Happilo",
+  "name": "California Inshell Walnut",
+  "img": "https://images.openfoodfacts.org/images/products/890/608/112/0212/front_en.3.400.jpg",
+  "qty": "200g",
+  "cat": "snacks",
+  "price": 54,
+  "emoji": "🛒",
+  "desc": "Kirana list ka regular member.",
+  "addedOn": "2026-12-02"
+ },
+ {
+  "code": "8904293723443",
+  "brand": "Flipkart Grocery",
+  "name": "White Peas",
+  "img": "https://images.openfoodfacts.org/images/products/890/429/372/3443/front_en.3.400.jpg",
+  "qty": "500g",
+  "cat": "snacks",
+  "price": 78,
+  "emoji": "🛒",
+  "desc": "Kirana list ka regular member.",
+  "addedOn": "2026-12-02"
+ },
+ {
+  "code": "8904293723368",
+  "brand": "Flipkart Grocery",
+  "name": "Raw Peanuts",
+  "img": "https://images.openfoodfacts.org/images/products/890/429/372/3368/front_en.3.400.jpg",
+  "qty": "1 kg",
+  "cat": "snacks",
+  "price": 196,
+  "emoji": "🛒",
+  "desc": "Kirana list ka regular member.",
+  "addedOn": "2026-12-02"
+ },
+ {
+  "code": "8806194067117",
+  "brand": "TONYMOLY",
+  "name": "Wonder Ceramide Mochi Toner",
+  "img": "https://images.openbeautyfacts.org/images/products/880/619/406/7117/front_en.6.400.jpg",
+  "qty": "Std pack",
+  "cat": "beauty",
+  "price": 478,
+  "emoji": "💄",
+  "desc": "Ek baar try karo, phir baat karenge.",
+  "addedOn": "2026-12-02"
  }
 ]
