@@ -13561,5 +13561,89 @@ export default [
   "emoji": "💄",
   "desc": "Ek baar try karo, phir baat karenge.",
   "addedOn": "2026-12-02"
+ },
+ {
+  "code": "5056784900093",
+  "brand": "Monster",
+  "name": "Orange Dreamsicle",
+  "img": "https://images.openfoodfacts.org/images/products/505/678/490/0093/front_en.3.400.jpg",
+  "qty": "500ml",
+  "cat": "snacks",
+  "price": 33,
+  "emoji": "🛒",
+  "desc": "Zaroorat padegi. Aaj ya kal.",
+  "addedOn": "2026-12-04"
+ },
+ {
+  "code": "8901058852141",
+  "brand": "KitKat",
+  "name": "Delights Caramel",
+  "img": "https://images.openfoodfacts.org/images/products/890/105/885/2141/front_en.29.400.jpg",
+  "qty": "50g",
+  "cat": "snacks",
+  "price": 35,
+  "emoji": "🛒",
+  "desc": "Chai mein dubao, jaldi nikalo. Timing sab kuch hai.",
+  "addedOn": "2026-12-04"
+ },
+ {
+  "code": "8901512949707",
+  "brand": "Sundrop",
+  "name": "Peanut Butter Jaggery - Creamy",
+  "img": "https://images.openfoodfacts.org/images/products/890/151/294/9707/front_en.5.400.jpg",
+  "qty": "900g",
+  "cat": "grocery",
+  "price": 146,
+  "emoji": "🥛",
+  "desc": "Fridge ka darwaza kholo, yahi dikhta hai.",
+  "addedOn": "2026-12-04"
+ },
+ {
+  "code": "8901512949905",
+  "brand": "Sundrop",
+  "name": "Peanut Butter High Protein",
+  "img": "https://images.openfoodfacts.org/images/products/890/151/294/9905/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 148,
+  "emoji": "🥛",
+  "desc": "Roti pe, bread pe, ya chamach se seedha.",
+  "addedOn": "2026-12-04"
+ },
+ {
+  "code": "8906020580190",
+  "brand": "iD",
+  "name": "Tomato Chutney",
+  "img": "https://images.openfoodfacts.org/images/products/890/602/058/0190/front_en.8.400.jpg",
+  "qty": "120 g",
+  "cat": "snacks",
+  "price": 196,
+  "emoji": "🛒",
+  "desc": "Roti pe, bread pe, ya chamach se seedha.",
+  "addedOn": "2026-12-04"
+ },
+ {
+  "code": "8906129575349",
+  "brand": "m caffeine",
+  "name": "Summer Breeze Perfume Body Lotion",
+  "img": "https://images.openbeautyfacts.org/images/products/890/612/957/5349/front_en.5.400.jpg",
+  "qty": "Std pack",
+  "cat": "beauty",
+  "price": 516,
+  "emoji": "💄",
+  "desc": "Ek baar try karo, phir baat karenge.",
+  "addedOn": "2026-12-04"
+ },
+ {
+  "code": "8904250602927",
+  "brand": "Leeford",
+  "name": "Femivin Intimate Wash",
+  "img": "https://images.openbeautyfacts.org/images/products/890/425/060/2927/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "beauty",
+  "price": 511,
+  "emoji": "💄",
+  "desc": "Sunday self-care ka regular.",
+  "addedOn": "2026-12-04"
  }
 ]
