@@ -13645,5 +13645,101 @@ export default [
   "emoji": "💄",
   "desc": "Sunday self-care ka regular.",
   "addedOn": "2026-12-04"
+ },
+ {
+  "code": "8906017862438",
+  "brand": "Bisk Farm",
+  "name": "Wafer Chocolate",
+  "img": "https://images.openfoodfacts.org/images/products/890/601/786/2438/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 17,
+  "emoji": "🍟",
+  "desc": "Guests ke liye rakha tha. Khud kha gaye.",
+  "addedOn": "2026-12-05"
+ },
+ {
+  "code": "8906020461307",
+  "brand": "Harvest Gold",
+  "name": "Crem Bites",
+  "img": "https://images.openfoodfacts.org/images/products/890/602/046/1307/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 16,
+  "emoji": "🛒",
+  "desc": "Ek packet khatam hone tak pata bhi nahi chalta.",
+  "addedOn": "2026-12-05"
+ },
+ {
+  "code": "8906010503987",
+  "brand": "Balaji",
+  "name": "Soft Imli",
+  "img": "https://images.openfoodfacts.org/images/products/890/601/050/3987/front_en.4.400.jpg",
+  "qty": "100000",
+  "cat": "snacks",
+  "price": 49,
+  "emoji": "🛒",
+  "desc": "Dunk karo. Toota to aapki galti.",
+  "addedOn": "2026-12-05"
+ },
+ {
+  "code": "8906080601767",
+  "brand": "Paper Boat",
+  "name": "Swing Lush Lychee",
+  "img": "https://images.openfoodfacts.org/images/products/890/608/060/1767/front_en.6.400.jpg",
+  "qty": "140ml",
+  "cat": "snacks",
+  "price": 98,
+  "emoji": "🛒",
+  "desc": "Kirana list ka regular member.",
+  "addedOn": "2026-12-05"
+ },
+ {
+  "code": "8901542016226",
+  "brand": "Glucon-D",
+  "name": "Glucon-D Regular",
+  "img": "https://images.openfoodfacts.org/images/products/890/154/201/6226/front_en.17.400.jpg",
+  "qty": "125 g",
+  "cat": "grocery",
+  "price": 23,
+  "emoji": "🛒",
+  "desc": "Basic hai. Isliye zaroori hai.",
+  "addedOn": "2026-12-05"
+ },
+ {
+  "code": "8901117249998",
+  "brand": "Prolyte",
+  "name": "ORS Apple Flavour",
+  "img": "https://images.openfoodfacts.org/images/products/890/111/724/9998/front_en.10.400.jpg",
+  "qty": "200ml",
+  "cat": "snacks",
+  "price": 41,
+  "emoji": "🛒",
+  "desc": "Zaroorat padegi. Aaj ya kal.",
+  "addedOn": "2026-12-05"
+ },
+ {
+  "code": "0015000047757",
+  "brand": "Gerber",
+  "name": "Yogurt blends snack",
+  "img": "https://images.openfoodfacts.org/images/products/001/500/004/7757/front_en.16.400.jpg",
+  "qty": "14 oz",
+  "cat": "snacks",
+  "price": 24,
+  "emoji": "🛒",
+  "desc": "Garmi mein isse behtar kuch nahi.",
+  "addedOn": "2026-12-05"
+ },
+ {
+  "code": "8904083305071",
+  "brand": "Milky Mist",
+  "name": "Pro Biotic Curd",
+  "img": "https://images.openfoodfacts.org/images/products/890/408/330/5071/front_en.3.400.jpg",
+  "qty": "1kg",
+  "cat": "snacks",
+  "price": 179,
+  "emoji": "🥛",
+  "desc": "Thanda, gaadha, aur seedha glass mein.",
+  "addedOn": "2026-12-05"
  }
 ]
