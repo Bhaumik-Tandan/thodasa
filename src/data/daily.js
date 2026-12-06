@@ -13741,5 +13741,113 @@ export default [
   "emoji": "🥛",
   "desc": "Thanda, gaadha, aur seedha glass mein.",
   "addedOn": "2026-12-05"
+ },
+ {
+  "code": "8908020496440",
+  "brand": "Skitos",
+  "name": "Mango Fruit Juice",
+  "img": "https://images.openfoodfacts.org/images/products/890/802/049/6440/front_en.5.400.jpg",
+  "qty": "200ml",
+  "cat": "snacks",
+  "price": 40,
+  "emoji": "🥤",
+  "desc": "Tetra pack wala nostalgia.",
+  "addedOn": "2026-12-06"
+ },
+ {
+  "code": "8901648002338",
+  "brand": "Mother Dairy",
+  "name": "Choco Brownie",
+  "img": "https://images.openfoodfacts.org/images/products/890/164/800/2338/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 20,
+  "emoji": "🛒",
+  "desc": "Chai mein dubao, jaldi nikalo. Timing sab kuch hai.",
+  "addedOn": "2026-12-06"
+ },
+ {
+  "code": "8906172546501",
+  "brand": "Huber & Holly",
+  "name": "Mango Icecream",
+  "img": "https://images.openfoodfacts.org/images/products/890/617/254/6501/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "icecream",
+  "price": 63,
+  "emoji": "🛒",
+  "desc": "Ghar mein rakhne wali cheez.",
+  "addedOn": "2026-12-06"
+ },
+ {
+  "code": "8904089994743",
+  "brand": "Heritage",
+  "name": "Vanilla ice cream",
+  "img": "https://images.openfoodfacts.org/images/products/890/408/999/4743/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "icecream",
+  "price": 40,
+  "emoji": "🍦",
+  "desc": "Garmi ka asli ilaaj.",
+  "addedOn": "2026-12-06"
+ },
+ {
+  "code": "8901052004669",
+  "brand": "Tetley",
+  "name": "GREEN TEA NATURAL MANGO FLAVOUR",
+  "img": "https://images.openfoodfacts.org/images/products/890/105/200/4669/front_en.5.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 253,
+  "emoji": "☕",
+  "desc": "Kadak, meethi, aur bilkul abhi.",
+  "addedOn": "2026-12-06"
+ },
+ {
+  "code": "8904132917057",
+  "brand": "Aarambh",
+  "name": "Danedar Assam Tea",
+  "img": "https://images.openfoodfacts.org/images/products/890/413/291/7057/front_en.6.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 224,
+  "emoji": "☕",
+  "desc": "Guests aaye to sabse pehle yahi banta hai.",
+  "addedOn": "2026-12-06"
+ },
+ {
+  "code": "8904013460207",
+  "brand": "Goodricke",
+  "name": "Roasted Darjeeling tea",
+  "img": "https://images.openfoodfacts.org/images/products/890/401/346/0207/front_en.5.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 203,
+  "emoji": "☕",
+  "desc": "Do cup se kam mein kaam nahi chalta.",
+  "addedOn": "2026-12-06"
+ },
+ {
+  "code": "7622201763213",
+  "brand": "Cadbury",
+  "name": "Silk Oreo Red Velvet",
+  "img": "https://images.openfoodfacts.org/images/products/762/220/176/3213/front_en.3.400.jpg",
+  "qty": "130 g",
+  "cat": "snacks",
+  "price": 27,
+  "emoji": "🛒",
+  "desc": "Guests ke liye rakha tha. Khud kha gaye.",
+  "addedOn": "2026-12-06"
+ },
+ {
+  "code": "8901088150095",
+  "brand": "Parachute",
+  "name": "Advanced Gold Coconut Hair Oil",
+  "img": "https://images.openbeautyfacts.org/images/products/890/108/815/0095/front_en.9.400.jpg",
+  "qty": "280 ml",
+  "cat": "beauty",
+  "price": 668,
+  "emoji": "💄",
+  "desc": "Glow ka shortcut. Sort of.",
+  "addedOn": "2026-12-06"
  }
 ]
