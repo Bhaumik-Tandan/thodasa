@@ -13981,5 +13981,113 @@ export default [
   "emoji": "💄",
   "desc": "Glow ka shortcut. Sort of.",
   "addedOn": "2026-12-07"
+ },
+ {
+  "code": "8901262151313",
+  "brand": "Amul",
+  "name": "Kool Koko Chocolate Flavoured Milk",
+  "img": "https://images.openfoodfacts.org/images/products/890/126/215/1313/front_en.11.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 74,
+  "emoji": "🍫",
+  "desc": "Fridge mein rakho. Thanda chocolate alag level hai.",
+  "addedOn": "2026-12-08"
+ },
+ {
+  "code": "8901063408203",
+  "brand": "Britannia",
+  "name": "Come Alive Dahi",
+  "img": "https://images.openfoodfacts.org/images/products/890/106/340/8203/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 33,
+  "emoji": "🛒",
+  "desc": "Pet ko aaram, garmi ko jawab.",
+  "addedOn": "2026-12-08"
+ },
+ {
+  "code": "8904221694784",
+  "brand": "As It Is",
+  "name": "Atom Whey Protein Creamy Strawberry",
+  "img": "https://images.openfoodfacts.org/images/products/890/422/169/4784/front_en.4.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 25,
+  "emoji": "🛒",
+  "desc": "Zaroorat padegi. Aaj ya kal.",
+  "addedOn": "2026-12-08"
+ },
+ {
+  "code": "8908015845086",
+  "brand": "Gokul",
+  "name": "Gokul Dahi",
+  "img": "https://images.openfoodfacts.org/images/products/890/801/584/5086/front_en.3.400.jpg",
+  "qty": "1kg",
+  "cat": "snacks",
+  "price": 210,
+  "emoji": "🛒",
+  "desc": "Dopahar ke khane ke baad. Neend guarantee.",
+  "addedOn": "2026-12-08"
+ },
+ {
+  "code": "8906076132602",
+  "brand": "the Baker's Dozen",
+  "name": "Choco Chip Cookies",
+  "img": "https://images.openfoodfacts.org/images/products/890/607/613/2602/front_en.4.400.jpg",
+  "qty": "60 g",
+  "cat": "snacks",
+  "price": 31,
+  "emoji": "🍪",
+  "desc": "Ek packet khatam hone tak pata bhi nahi chalta.",
+  "addedOn": "2026-12-08"
+ },
+ {
+  "code": "8908003823041",
+  "brand": "Satyavijay",
+  "name": "Toofani Garlic Chutney",
+  "img": "https://images.openfoodfacts.org/images/products/890/800/382/3041/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 74,
+  "emoji": "🛒",
+  "desc": "Fridge ka darwaza kholo, yahi dikhta hai.",
+  "addedOn": "2026-12-08"
+ },
+ {
+  "code": "8908003823089",
+  "brand": "Satyavijay",
+  "name": "Tamarind-Dates Chutney",
+  "img": "https://images.openfoodfacts.org/images/products/890/800/382/3089/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 86,
+  "emoji": "🛒",
+  "desc": "Fridge ka darwaza kholo, yahi dikhta hai.",
+  "addedOn": "2026-12-08"
+ },
+ {
+  "code": "8901088001717",
+  "brand": "Parachute",
+  "name": "Naturale Anti Hair Fall Shampoo",
+  "img": "https://images.openbeautyfacts.org/images/products/890/108/800/1717/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "beauty",
+  "price": 249,
+  "emoji": "💄",
+  "desc": "Dressing table pe jagah pakki.",
+  "addedOn": "2026-12-08"
+ },
+ {
+  "code": "8906157904920",
+  "brand": "Bare Anatomy",
+  "name": "Anti-Dandruff Shampoo",
+  "img": "https://images.openbeautyfacts.org/images/products/890/615/790/4920/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "beauty",
+  "price": 509,
+  "emoji": "💄",
+  "desc": "Dressing table pe jagah pakki.",
+  "addedOn": "2026-12-08"
  }
 ]
