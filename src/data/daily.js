@@ -14089,5 +14089,101 @@ export default [
   "emoji": "💄",
   "desc": "Dressing table pe jagah pakki.",
   "addedOn": "2026-12-08"
+ },
+ {
+  "code": "8901207032110",
+  "brand": "Real",
+  "name": "Litchi juice 180ml",
+  "img": "https://images.openfoodfacts.org/images/products/890/120/703/2110/front_en.27.400.jpg",
+  "qty": "180",
+  "cat": "snacks",
+  "price": 27,
+  "emoji": "🥤",
+  "desc": "Straw daalo aur khatam karo.",
+  "addedOn": "2026-12-09"
+ },
+ {
+  "code": "8906080600616",
+  "brand": "Paper Boat",
+  "name": "Alphonso Mango",
+  "img": "https://images.openfoodfacts.org/images/products/890/608/060/0616/front_en.3.400.jpg",
+  "qty": "150ml",
+  "cat": "snacks",
+  "price": 26,
+  "emoji": "🛒",
+  "desc": "Garmi mein fridge se seedha.",
+  "addedOn": "2026-12-09"
+ },
+ {
+  "code": "8902080002733",
+  "brand": "Tropicana",
+  "name": "Fruitz Mixed Fruit Magic",
+  "img": "https://images.openfoodfacts.org/images/products/890/208/000/2733/front_en.3.400.jpg",
+  "qty": "180ml",
+  "cat": "snacks",
+  "price": 26,
+  "emoji": "🛒",
+  "desc": "Garmi mein fridge se seedha.",
+  "addedOn": "2026-12-09"
+ },
+ {
+  "code": "8901262173223",
+  "brand": "Amul",
+  "name": "Butterscotch Bliss",
+  "img": "https://images.openfoodfacts.org/images/products/890/126/217/3223/front_en.7.400.jpg",
+  "qty": "750 mL",
+  "cat": "grocery",
+  "price": 45,
+  "emoji": "🥛",
+  "desc": "Ghar mein rakhne wali cheez.",
+  "addedOn": "2026-12-09"
+ },
+ {
+  "code": "8906023411125",
+  "brand": "Cream Bell",
+  "name": "Sacch Mucch Aam",
+  "img": "https://images.openfoodfacts.org/images/products/890/602/341/1125/front_en.4.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 53,
+  "emoji": "🛒",
+  "desc": "Zaroorat padegi. Aaj ya kal.",
+  "addedOn": "2026-12-09"
+ },
+ {
+  "code": "8906010916008",
+  "brand": "Dairy Day",
+  "name": "Choco Bar ,Choco Vanilla Stick",
+  "img": "https://images.openfoodfacts.org/images/products/890/601/091/6008/front_en.3.400.jpg",
+  "qty": "35ml/28g",
+  "cat": "snacks",
+  "price": 34,
+  "emoji": "🛒",
+  "desc": "Chhota packet lena tha. Bada le aaye.",
+  "addedOn": "2026-12-09"
+ },
+ {
+  "code": "8901030980053",
+  "brand": "Kissan",
+  "name": "Peanut Butter Crunchy",
+  "img": "https://images.openfoodfacts.org/images/products/890/103/098/0053/front_de.3.400.jpg",
+  "qty": "350g",
+  "cat": "grocery",
+  "price": 147,
+  "emoji": "🥛",
+  "desc": "Thoda zyada daal do. Kisi ko farak nahi padta.",
+  "addedOn": "2026-12-09"
+ },
+ {
+  "code": "8908010900070",
+  "brand": "Pintola",
+  "name": "All natural peanut butter (crunchy)",
+  "img": "https://images.openfoodfacts.org/images/products/890/801/090/0070/front_en.22.400.jpg",
+  "qty": "1 kg",
+  "cat": "grocery",
+  "price": 218,
+  "emoji": "🥛",
+  "desc": "Roti pe, bread pe, ya chamach se seedha.",
+  "addedOn": "2026-12-09"
  }
 ]
