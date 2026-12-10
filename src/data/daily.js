@@ -14185,5 +14185,101 @@ export default [
   "emoji": "🥛",
   "desc": "Roti pe, bread pe, ya chamach se seedha.",
   "addedOn": "2026-12-09"
+ },
+ {
+  "code": "0986614900106",
+  "brand": "SPOT ON",
+  "name": "OK Hyderabadi Veg Biriyani",
+  "img": "https://images.openfoodfacts.org/images/products/098/661/490/0106/front_en.19.400.jpg",
+  "qty": "25 grams",
+  "cat": "snacks",
+  "price": 18,
+  "emoji": "🛒",
+  "desc": "Sham ki chai ka default partner.",
+  "addedOn": "2026-12-10"
+ },
+ {
+  "code": "8906010500856",
+  "brand": "Balaji",
+  "name": "Khakhra",
+  "img": "https://images.openfoodfacts.org/images/products/890/601/050/0856/front_en.3.400.jpg",
+  "qty": "200 g",
+  "cat": "snacks",
+  "price": 18,
+  "emoji": "🛒",
+  "desc": "Kirana list ka regular member.",
+  "addedOn": "2026-12-10"
+ },
+ {
+  "code": "8908019319286",
+  "brand": "Chakote",
+  "name": "Kolhapuri Bhadang",
+  "img": "https://images.openfoodfacts.org/images/products/890/801/931/9286/front_en.5.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 12,
+  "emoji": "🛒",
+  "desc": "Roz ki list mein chupke se aa jaata hai.",
+  "addedOn": "2026-12-10"
+ },
+ {
+  "code": "8901512562807",
+  "brand": "ACT 2",
+  "name": "Butter flavour popcorn",
+  "img": "https://images.openfoodfacts.org/images/products/890/151/256/2807/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 20,
+  "emoji": "🥛",
+  "desc": "Ghar ki khushboo isi se aati hai.",
+  "addedOn": "2026-12-10"
+ },
+ {
+  "code": "8901063325227",
+  "brand": "Britannia",
+  "name": "Toast Tea Rusk",
+  "img": "https://images.openfoodfacts.org/images/products/890/106/332/5227/front_en.9.400.jpg",
+  "qty": "50",
+  "cat": "snacks",
+  "price": 20,
+  "emoji": "🍪",
+  "desc": "Chai mein dubao, jaldi nikalo. Timing sab kuch hai.",
+  "addedOn": "2026-12-10"
+ },
+ {
+  "code": "8904004402032",
+  "brand": "Haldiram's",
+  "name": "All In One",
+  "img": "https://images.openfoodfacts.org/images/products/890/400/440/2032/front_en.15.400.jpg",
+  "qty": "400gm",
+  "cat": "snacks",
+  "price": 18,
+  "emoji": "🛒",
+  "desc": "Kirana list ka regular member.",
+  "addedOn": "2026-12-10"
+ },
+ {
+  "code": "8906152260885",
+  "brand": "Sunder",
+  "name": "Marie go round",
+  "img": "https://images.openfoodfacts.org/images/products/890/615/226/0885/front_en.3.400.jpg",
+  "qty": "74g",
+  "cat": "snacks",
+  "price": 14,
+  "emoji": "🛒",
+  "desc": "Dunk karo. Toota to aapki galti.",
+  "addedOn": "2026-12-10"
+ },
+ {
+  "code": "8909081004391",
+  "brand": "Sunfeast",
+  "name": "Supermilk Biscuits",
+  "img": "https://images.openfoodfacts.org/images/products/890/908/100/4391/front_en.9.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 36,
+  "emoji": "🍪",
+  "desc": "Ek packet khatam hone tak pata bhi nahi chalta.",
+  "addedOn": "2026-12-10"
  }
 ]
