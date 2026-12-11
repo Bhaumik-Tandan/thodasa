@@ -14281,5 +14281,113 @@ export default [
   "emoji": "🍪",
   "desc": "Ek packet khatam hone tak pata bhi nahi chalta.",
   "addedOn": "2026-12-10"
+ },
+ {
+  "code": "6001069206581",
+  "brand": "Lay's",
+  "name": "Potato Chips Salt & Vinegar Flavour",
+  "img": "https://images.openfoodfacts.org/images/products/600/106/920/6581/front_en.10.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 17,
+  "emoji": "🍟",
+  "desc": "Namak, masala, aur zero pachtava.",
+  "addedOn": "2026-12-11"
+ },
+ {
+  "code": "8906004563133",
+  "brand": "7 Wonders",
+  "name": "Diamond 7 Wonders Lentil Crackers",
+  "img": "https://images.openfoodfacts.org/images/products/890/600/456/3133/front_hi.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 31,
+  "emoji": "🛒",
+  "desc": "Namak, masala, aur zero pachtava.",
+  "addedOn": "2026-12-11"
+ },
+ {
+  "code": "8904063200525",
+  "brand": "Haldiram's",
+  "name": "Salted Banana Chips",
+  "img": "https://images.openfoodfacts.org/images/products/890/406/320/0525/front_en.3.400.jpg",
+  "qty": "200g",
+  "cat": "snacks",
+  "price": 19,
+  "emoji": "🍟",
+  "desc": "Ek haath packet, doosra remote. Set.",
+  "addedOn": "2026-12-11"
+ },
+ {
+  "code": "8908001658034",
+  "brand": "Ocean",
+  "name": "Fruit drink pink guava fruit flavour",
+  "img": "https://images.openfoodfacts.org/images/products/890/800/165/8034/front_en.16.400.jpg",
+  "qty": "500ml",
+  "cat": "snacks",
+  "price": 45,
+  "emoji": "🥤",
+  "desc": "Zaroorat padegi. Aaj ya kal.",
+  "addedOn": "2026-12-11"
+ },
+ {
+  "code": "8902979050883",
+  "brand": "CavinKare",
+  "name": "Cavin's Vanilla Milkshake 180ml",
+  "img": "https://images.openfoodfacts.org/images/products/890/297/905/0883/front_en.3.400.jpg",
+  "qty": "200ml",
+  "cat": "snacks",
+  "price": 49,
+  "emoji": "🥛",
+  "desc": "Ubaalna mat bhoolna.",
+  "addedOn": "2026-12-11"
+ },
+ {
+  "code": "8901262130325",
+  "brand": "Amul",
+  "name": "Pro Chocolate 500g pp",
+  "img": "https://images.openfoodfacts.org/images/products/890/126/213/0325/front_en.11.400.jpg",
+  "qty": "5",
+  "cat": "snacks",
+  "price": 41,
+  "emoji": "🍫",
+  "desc": "Chhote bacche isi ke liye pyaar karte hain.",
+  "addedOn": "2026-12-11"
+ },
+ {
+  "code": "8908006989515",
+  "brand": "Nutritius",
+  "name": "Chocolate Chikki",
+  "img": "https://images.openfoodfacts.org/images/products/890/800/698/9515/front_en.14.400.jpg",
+  "qty": "26 g",
+  "cat": "snacks",
+  "price": 21,
+  "emoji": "🍫",
+  "desc": "Baantne ke liye tha. Ab nahi hai.",
+  "addedOn": "2026-12-11"
+ },
+ {
+  "code": "8901063370050",
+  "brand": "Brityana",
+  "name": "Good day Biscuits",
+  "img": "https://images.openfoodfacts.org/images/products/890/106/337/0050/front_en.3.400.jpg",
+  "qty": "100g",
+  "cat": "snacks",
+  "price": 23,
+  "emoji": "🍪",
+  "desc": "Sham ki chai ka default partner.",
+  "addedOn": "2026-12-11"
+ },
+ {
+  "code": "8906105490024",
+  "brand": "ST. D'vence",
+  "name": "Moisturizer winter edition",
+  "img": "https://images.openbeautyfacts.org/images/products/890/610/549/0024/front_en.4.400.jpg",
+  "qty": "300ml",
+  "cat": "beauty",
+  "price": 623,
+  "emoji": "💄",
+  "desc": "Dressing table pe jagah pakki.",
+  "addedOn": "2026-12-11"
  }
 ]
