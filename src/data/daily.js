@@ -14869,5 +14869,77 @@ export default [
   "emoji": "💄",
   "desc": "Dressing table pe jagah pakki.",
   "addedOn": "2026-12-15"
+ },
+ {
+  "code": "8908029375005",
+  "brand": "Super Gram",
+  "name": "Protein Nacho Chips",
+  "img": "https://images.openfoodfacts.org/images/products/890/802/937/5005/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 33,
+  "emoji": "🍟",
+  "desc": "Ek haath packet, doosra remote. Set.",
+  "addedOn": "2026-12-16"
+ },
+ {
+  "code": "8904004402803",
+  "brand": "Haldiram's",
+  "name": "Panchratan Mix",
+  "img": "https://images.openfoodfacts.org/images/products/890/400/440/2803/front_en.3.400.jpg",
+  "qty": "37g",
+  "cat": "snacks",
+  "price": 18,
+  "emoji": "🛒",
+  "desc": "Chhota packet lena tha. Bada le aaye.",
+  "addedOn": "2026-12-16"
+ },
+ {
+  "code": "8964002345830",
+  "brand": "Lay's",
+  "name": "MAXX Spicy Kimchi",
+  "img": "https://images.openfoodfacts.org/images/products/896/400/234/5830/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 39,
+  "emoji": "🛒",
+  "desc": "Namak, masala, aur zero pachtava.",
+  "addedOn": "2026-12-16"
+ },
+ {
+  "code": "8901648096986",
+  "brand": "Mother Dairy",
+  "name": "Dahi Small Can",
+  "img": "https://images.openfoodfacts.org/images/products/890/164/809/6986/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 47,
+  "emoji": "🛒",
+  "desc": "Thanda, gaadha, aur seedha glass mein.",
+  "addedOn": "2026-12-16"
+ },
+ {
+  "code": "8886304600465",
+  "brand": "St. Ives",
+  "name": "Blemish Care Creamy Scrub",
+  "img": "https://images.openbeautyfacts.org/images/products/888/630/460/0465/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "beauty",
+  "price": 252,
+  "emoji": "💄",
+  "desc": "Glow ka shortcut. Sort of.",
+  "addedOn": "2026-12-16"
+ },
+ {
+  "code": "8961014270006",
+  "brand": "Sunsilk",
+  "name": "Hairfall Solution Shampoo",
+  "img": "https://images.openbeautyfacts.org/images/products/896/101/427/0006/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "beauty",
+  "price": 404,
+  "emoji": "💄",
+  "desc": "Glow ka shortcut. Sort of.",
+  "addedOn": "2026-12-16"
  }
 ]
