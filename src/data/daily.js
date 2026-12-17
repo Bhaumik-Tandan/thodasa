@@ -14941,5 +14941,101 @@ export default [
   "emoji": "💄",
   "desc": "Glow ka shortcut. Sort of.",
   "addedOn": "2026-12-16"
+ },
+ {
+  "code": "8901088772433",
+  "brand": "Saffola",
+  "name": "Masala Millets",
+  "img": "https://images.openfoodfacts.org/images/products/890/108/877/2433/front_en.12.400.jpg",
+  "qty": "35g",
+  "cat": "grocery",
+  "price": 132,
+  "emoji": "🛒",
+  "desc": "Healthy khane ka irada. Shuruaat yahin se.",
+  "addedOn": "2026-12-17"
+ },
+ {
+  "code": "8901491103787",
+  "brand": "Pepsico",
+  "name": "Flocon d'avoine pour poridg",
+  "img": "https://images.openfoodfacts.org/images/products/890/149/110/3787/front_fr.4.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 164,
+  "emoji": "🛒",
+  "desc": "Healthy khane ka irada. Shuruaat yahin se.",
+  "addedOn": "2026-12-17"
+ },
+ {
+  "code": "8901499011367",
+  "brand": "Kellogg's",
+  "name": "Chocos variety pack 7 packs",
+  "img": "https://images.openfoodfacts.org/images/products/890/149/901/1367/front_fr.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 206,
+  "emoji": "🛒",
+  "desc": "Chhote bacche isi ke liye pyaar karte hain.",
+  "addedOn": "2026-12-17"
+ },
+ {
+  "code": "8906009780214",
+  "brand": "Maganlal",
+  "name": "Chikki",
+  "img": "https://images.openfoodfacts.org/images/products/890/600/978/0214/front_en.3.400.jpg",
+  "qty": "250g",
+  "cat": "snacks",
+  "price": 35,
+  "emoji": "🛒",
+  "desc": "Ghar mein rakhne wali cheez.",
+  "addedOn": "2026-12-17"
+ },
+ {
+  "code": "8906012240019",
+  "brand": "Dilbahar",
+  "name": "Anardana Goli",
+  "img": "https://images.openfoodfacts.org/images/products/890/601/224/0019/front_en.4.400.jpg",
+  "qty": "100 g",
+  "cat": "snacks",
+  "price": 27,
+  "emoji": "🛒",
+  "desc": "Zaroorat padegi. Aaj ya kal.",
+  "addedOn": "2026-12-17"
+ },
+ {
+  "code": "8908010405025",
+  "brand": "Shivam",
+  "name": "Jelly Sweets",
+  "img": "https://images.openfoodfacts.org/images/products/890/801/040/5025/front_en.3.400.jpg",
+  "qty": "100 g",
+  "cat": "snacks",
+  "price": 19,
+  "emoji": "🛒",
+  "desc": "Thoda zyada daal do. Kisi ko farak nahi padta.",
+  "addedOn": "2026-12-17"
+ },
+ {
+  "code": "8901058005783",
+  "brand": "Maggi",
+  "name": "Special Masala Noodles",
+  "img": "https://images.openfoodfacts.org/images/products/890/105/800/5783/front_en.18.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 18,
+  "emoji": "🍜",
+  "desc": "Do minute ka vaada. Paanch lagte hain. Chalta hai.",
+  "addedOn": "2026-12-17"
+ },
+ {
+  "code": "8906032019794",
+  "brand": "Patanjali",
+  "name": "Noodles",
+  "img": "https://images.openfoodfacts.org/images/products/890/603/201/9794/front_en.9.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 18,
+  "emoji": "🍜",
+  "desc": "Do minute ka vaada. Paanch lagte hain. Chalta hai.",
+  "addedOn": "2026-12-17"
  }
 ]
