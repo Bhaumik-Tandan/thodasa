@@ -15037,5 +15037,101 @@ export default [
   "emoji": "🍜",
   "desc": "Do minute ka vaada. Paanch lagte hain. Chalta hai.",
   "addedOn": "2026-12-17"
+ },
+ {
+  "code": "8901262153331",
+  "brand": "Amul",
+  "name": "Protein Blueberry Shake",
+  "img": "https://images.openfoodfacts.org/images/products/890/126/215/3331/front_en.4.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 53,
+  "emoji": "🛒",
+  "desc": "Thanda, gaadha, aur seedha glass mein.",
+  "addedOn": "2026-12-18"
+ },
+ {
+  "code": "00001296",
+  "brand": "Herbalife",
+  "name": "Afresh Energy Drink Mix",
+  "img": "https://images.openfoodfacts.org/images/products/000/000/000/1296/front_en.6.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 120,
+  "emoji": "🥤",
+  "desc": "Gym se pehle ya exam se pehle. Dono chalega.",
+  "addedOn": "2026-12-18"
+ },
+ {
+  "code": "00001291",
+  "brand": "Herbalife",
+  "name": "Afresh",
+  "img": "https://images.openfoodfacts.org/images/products/000/000/000/1291/front_en.3.400.jpg",
+  "qty": "50 g",
+  "cat": "snacks",
+  "price": 21,
+  "emoji": "🛒",
+  "desc": "Zaroorat padegi. Aaj ya kal.",
+  "addedOn": "2026-12-18"
+ },
+ {
+  "code": "8906021062466",
+  "brand": "Molsi's",
+  "name": "Cashew Pepper Dry Roasted",
+  "img": "https://images.openfoodfacts.org/images/products/890/602/106/2466/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 44,
+  "emoji": "🛒",
+  "desc": "Roz ki list mein chupke se aa jaata hai.",
+  "addedOn": "2026-12-18"
+ },
+ {
+  "code": "8904083505693",
+  "brand": "24 Mantra Organic",
+  "name": "24 Mantra Peanut",
+  "img": "https://images.openfoodfacts.org/images/products/890/408/350/5693/front_en.3.400.jpg",
+  "qty": "500g",
+  "cat": "snacks",
+  "price": 58,
+  "emoji": "🛒",
+  "desc": "Kirana list ka regular member.",
+  "addedOn": "2026-12-18"
+ },
+ {
+  "code": "8908002811001",
+  "brand": "Dmart",
+  "name": "Gujarat Gold MAKKA POUHA",
+  "img": "https://images.openfoodfacts.org/images/products/890/800/281/1001/front_en.8.400.jpg",
+  "qty": "400 gm",
+  "cat": "snacks",
+  "price": 42,
+  "emoji": "🛒",
+  "desc": "Kirana list ka regular member.",
+  "addedOn": "2026-12-18"
+ },
+ {
+  "code": "8904355400053",
+  "brand": "Apollo",
+  "name": "Electro choice pomegranate",
+  "img": "https://images.openfoodfacts.org/images/products/890/435/540/0053/front_en.3.400.jpg",
+  "qty": "200 ml",
+  "cat": "snacks",
+  "price": 32,
+  "emoji": "🛒",
+  "desc": "Tetra pack wala nostalgia.",
+  "addedOn": "2026-12-18"
+ },
+ {
+  "code": "8906191550251",
+  "brand": "Naturals",
+  "name": "Coconut ice Cream",
+  "img": "https://images.openfoodfacts.org/images/products/890/619/155/0251/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "icecream",
+  "price": 188,
+  "emoji": "🍦",
+  "desc": "Garmi ka asli ilaaj.",
+  "addedOn": "2026-12-18"
  }
 ]
