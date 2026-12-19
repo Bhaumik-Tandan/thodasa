@@ -15133,5 +15133,101 @@ export default [
   "emoji": "🍦",
   "desc": "Garmi ka asli ilaaj.",
   "addedOn": "2026-12-18"
+ },
+ {
+  "code": "6291109980940",
+  "brand": "Pringles",
+  "name": "Hot & spicy",
+  "img": "https://images.openfoodfacts.org/images/products/629/110/998/0940/front_en.3.400.jpg",
+  "qty": "165g",
+  "cat": "grocery",
+  "price": 33,
+  "emoji": "🛒",
+  "desc": "Healthy khane ka irada. Shuruaat yahin se.",
+  "addedOn": "2026-12-19"
+ },
+ {
+  "code": "8909081002267",
+  "brand": "Bingo",
+  "name": "Tedhe Medhe Masala Tadka",
+  "img": "https://images.openfoodfacts.org/images/products/890/908/100/2267/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 25,
+  "emoji": "🛒",
+  "desc": "Zaroorat padegi. Aaj ya kal.",
+  "addedOn": "2026-12-19"
+ },
+ {
+  "code": "8906006170032",
+  "brand": "O'Yes",
+  "name": "Puffs Cocktail",
+  "img": "https://images.openfoodfacts.org/images/products/890/600/617/0032/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 18,
+  "emoji": "🛒",
+  "desc": "Chhota packet lena tha. Bada le aaye.",
+  "addedOn": "2026-12-19"
+ },
+ {
+  "code": "8905507011424",
+  "brand": "First Crop",
+  "name": "Butter Cookies",
+  "img": "https://images.openfoodfacts.org/images/products/890/550/701/1424/front_en.3.400.jpg",
+  "qty": "200g",
+  "cat": "grocery",
+  "price": 29,
+  "emoji": "🍪",
+  "desc": "Dunk karo. Toota to aapki galti.",
+  "addedOn": "2026-12-19"
+ },
+ {
+  "code": "8906152260182",
+  "brand": "Sunder",
+  "name": "Sundar coconut cookies 30 MRP",
+  "img": "https://images.openfoodfacts.org/images/products/890/615/226/0182/front_en.4.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 49,
+  "emoji": "🍪",
+  "desc": "Dunk karo. Toota to aapki galti.",
+  "addedOn": "2026-12-19"
+ },
+ {
+  "code": "8901719130892",
+  "brand": "Parle",
+  "name": "HiDE &SEEK CHOCOLATE FLAVOURED Creme Sandwiches",
+  "img": "https://images.openfoodfacts.org/images/products/890/171/913/0892/front_en.4.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 41,
+  "emoji": "🍫",
+  "desc": "Ek packet khatam hone tak pata bhi nahi chalta.",
+  "addedOn": "2026-12-19"
+ },
+ {
+  "code": "8906166220189",
+  "brand": "Unifit",
+  "name": "Rolled Oats",
+  "img": "https://images.openfoodfacts.org/images/products/890/616/622/0189/front_en.3.400.jpg",
+  "qty": "1kg",
+  "cat": "grocery",
+  "price": 179,
+  "emoji": "🥣",
+  "desc": "Healthy khane ka irada. Shuruaat yahin se.",
+  "addedOn": "2026-12-19"
+ },
+ {
+  "code": "8906032019299",
+  "brand": "Patanjali",
+  "name": "Rolled Oats 500 gm",
+  "img": "https://images.openfoodfacts.org/images/products/890/603/201/9299/front_en.5.400.jpg",
+  "qty": "500 gm",
+  "cat": "grocery",
+  "price": 133,
+  "emoji": "🥣",
+  "desc": "Doodh daalo, do minute ruko, ho gaya.",
+  "addedOn": "2026-12-19"
  }
 ]
