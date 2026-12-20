@@ -15229,5 +15229,65 @@ export default [
   "emoji": "🥣",
   "desc": "Doodh daalo, do minute ruko, ho gaya.",
   "addedOn": "2026-12-19"
+ },
+ {
+  "code": "8901719130724",
+  "brand": "Parle",
+  "name": "2020 Gold",
+  "img": "https://images.openfoodfacts.org/images/products/890/171/913/0724/front_en.12.400.jpg",
+  "qty": "604.8g",
+  "cat": "snacks",
+  "price": 28,
+  "emoji": "🛒",
+  "desc": "Sham ki chai ka default partner.",
+  "addedOn": "2026-12-20"
+ },
+ {
+  "code": "8908015590740",
+  "brand": "Nihkan",
+  "name": "Moringa Chia Baked Protein Crackers",
+  "img": "https://images.openfoodfacts.org/images/products/890/801/559/0740/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 10,
+  "emoji": "🛒",
+  "desc": "Crunch itna loud, poora ghar sun leta hai.",
+  "addedOn": "2026-12-20"
+ },
+ {
+  "code": "8901044136286",
+  "brand": "Mazaana",
+  "name": "Choco Spread",
+  "img": "https://images.openfoodfacts.org/images/products/890/104/413/6286/front_en.5.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 71,
+  "emoji": "🍯",
+  "desc": "Chhote bacche isi ke liye pyaar karte hain.",
+  "addedOn": "2026-12-20"
+ },
+ {
+  "code": "8906157904678",
+  "brand": "Chemist at Play",
+  "name": "Lip Balm",
+  "img": "https://images.openbeautyfacts.org/images/products/890/615/790/4678/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "beauty",
+  "price": 304,
+  "emoji": "💄",
+  "desc": "Ek baar try karo, phir baat karenge.",
+  "addedOn": "2026-12-20"
+ },
+ {
+  "code": "8901396388760",
+  "brand": "Dettol",
+  "name": "Foaming Hand Wash Strawberry",
+  "img": "https://images.openbeautyfacts.org/images/products/890/139/638/8760/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "beauty",
+  "price": 609,
+  "emoji": "💄",
+  "desc": "Sunday self-care ka regular.",
+  "addedOn": "2026-12-20"
  }
 ]
