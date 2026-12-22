@@ -15409,5 +15409,113 @@ export default [
   "emoji": "💄",
   "desc": "Glow ka shortcut. Sort of.",
   "addedOn": "2026-12-21"
+ },
+ {
+  "code": "8906010917838",
+  "brand": "Polar Bear",
+  "name": "Vanilla Ice Cream",
+  "img": "https://images.openfoodfacts.org/images/products/890/601/091/7838/front_en.3.400.jpg",
+  "qty": "500ml / 280g",
+  "cat": "icecream",
+  "price": 136,
+  "emoji": "🍦",
+  "desc": "Freezer se nikala. Do minute ruko. Phir khao.",
+  "addedOn": "2026-12-22"
+ },
+ {
+  "code": "4901167300643",
+  "brand": "Amul",
+  "name": "Vanilla Sugar Free",
+  "img": "https://images.openfoodfacts.org/images/products/490/116/730/0643/front_en.3.400.jpg",
+  "qty": "67g",
+  "cat": "grocery",
+  "price": 93,
+  "emoji": "🌾",
+  "desc": "Basic hai. Isliye zaroori hai.",
+  "addedOn": "2026-12-22"
+ },
+ {
+  "code": "8904083320524",
+  "brand": "Milky Mist",
+  "name": "Alphonso Mango Delight Ice cream",
+  "img": "https://images.openfoodfacts.org/images/products/890/408/332/0524/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "icecream",
+  "price": 120,
+  "emoji": "🍦",
+  "desc": "Dinner ke baad ki asli wajah.",
+  "addedOn": "2026-12-22"
+ },
+ {
+  "code": "8906097640193",
+  "brand": "Spice Temptation",
+  "name": "Kaju Bar cake 200g",
+  "img": "https://images.openfoodfacts.org/images/products/890/609/764/0193/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 31,
+  "emoji": "🛒",
+  "desc": "Ek packet khatam hone tak pata bhi nahi chalta.",
+  "addedOn": "2026-12-22"
+ },
+ {
+  "code": "0796554039794",
+  "brand": "Ditch the Guilt",
+  "name": "Blueberry Cheese Cake Bar",
+  "img": "https://images.openfoodfacts.org/images/products/079/655/403/9794/front_en.3.400.jpg",
+  "qty": "60 g",
+  "cat": "snacks",
+  "price": 34,
+  "emoji": "🥛",
+  "desc": "Mood kharab ho to yahi kaam aata hai.",
+  "addedOn": "2026-12-22"
+ },
+ {
+  "code": "8901071701952",
+  "brand": "Hershey's",
+  "name": "Hershy's Kisses cookies 'n' creme",
+  "img": "https://images.openfoodfacts.org/images/products/890/107/170/1952/front_fr.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 46,
+  "emoji": "🍪",
+  "desc": "Ek packet khatam hone tak pata bhi nahi chalta.",
+  "addedOn": "2026-12-22"
+ },
+ {
+  "code": "8908006267392",
+  "brand": "2m CocoA",
+  "name": "Dark chocolate 55%",
+  "img": "https://images.openfoodfacts.org/images/products/890/800/626/7392/front_en.5.400.jpg",
+  "qty": "500g",
+  "cat": "snacks",
+  "price": 19,
+  "emoji": "🍫",
+  "desc": "Chhote bacche isi ke liye pyaar karte hain.",
+  "addedOn": "2026-12-22"
+ },
+ {
+  "code": "8904004403824",
+  "brand": "Haldiram's",
+  "name": "Moong Dal Chatpata Masala",
+  "img": "https://images.openfoodfacts.org/images/products/890/400/440/3824/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 38,
+  "emoji": "🌾",
+  "desc": "Yeh khatam hua to ghar mein khana band.",
+  "addedOn": "2026-12-22"
+ },
+ {
+  "code": "4987176177773",
+  "brand": "Old Spice",
+  "name": "Original Deodorant Body Spray",
+  "img": "https://images.openbeautyfacts.org/images/products/498/717/617/7773/front_en.10.400.jpg",
+  "qty": "140ml",
+  "cat": "beauty",
+  "price": 169,
+  "emoji": "💄",
+  "desc": "Dressing table pe jagah pakki.",
+  "addedOn": "2026-12-22"
  }
 ]
