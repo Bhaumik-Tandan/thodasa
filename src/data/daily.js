@@ -15517,5 +15517,101 @@ export default [
   "emoji": "💄",
   "desc": "Dressing table pe jagah pakki.",
   "addedOn": "2026-12-22"
+ },
+ {
+  "code": "8904057302648",
+  "brand": "Open Secret",
+  "name": "Un-junked jeera biscuit",
+  "img": "https://images.openfoodfacts.org/images/products/890/405/730/2648/front_en.11.400.jpg",
+  "qty": "40 g",
+  "cat": "snacks",
+  "price": 29,
+  "emoji": "🍪",
+  "desc": "Dunk karo. Toota to aapki galti.",
+  "addedOn": "2026-12-23"
+ },
+ {
+  "code": "8909081004117",
+  "brand": "Sunfeast",
+  "name": "Wowzers Lemon",
+  "img": "https://images.openfoodfacts.org/images/products/890/908/100/4117/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 38,
+  "emoji": "🛒",
+  "desc": "Sham ki chai ka default partner.",
+  "addedOn": "2026-12-23"
+ },
+ {
+  "code": "8996001312667",
+  "brand": "Mayora",
+  "name": "Malkist Cappuccino",
+  "img": "https://images.openfoodfacts.org/images/products/899/600/131/2667/front_en.5.400.jpg",
+  "qty": "144g",
+  "cat": "snacks",
+  "price": 36,
+  "emoji": "🛒",
+  "desc": "Ek packet khatam hone tak pata bhi nahi chalta.",
+  "addedOn": "2026-12-23"
+ },
+ {
+  "code": "8904256726290",
+  "brand": "BB Royal",
+  "name": "Choco Fills",
+  "img": "https://images.openfoodfacts.org/images/products/890/425/672/6290/front_en.5.400.jpg",
+  "qty": "250g",
+  "cat": "grocery",
+  "price": 169,
+  "emoji": "🛒",
+  "desc": "Mood kharab ho to yahi kaam aata hai.",
+  "addedOn": "2026-12-23"
+ },
+ {
+  "code": "8903363003362",
+  "brand": "Nutri Delite",
+  "name": "Chocoflakes",
+  "img": "https://images.openfoodfacts.org/images/products/890/336/300/3362/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 141,
+  "emoji": "🥣",
+  "desc": "Mood kharab ho to yahi kaam aata hai.",
+  "addedOn": "2026-12-23"
+ },
+ {
+  "code": "8904043904054",
+  "brand": "Tata Sampann",
+  "name": "Poha (Thin)",
+  "img": "https://images.openfoodfacts.org/images/products/890/404/390/4054/front_en.3.400.jpg",
+  "qty": "500 g",
+  "cat": "grocery",
+  "price": 167,
+  "emoji": "🛒",
+  "desc": "January mein khareeda. February mein bhool gaye.",
+  "addedOn": "2026-12-23"
+ },
+ {
+  "code": "8901688120733",
+  "brand": "Sumeru",
+  "name": "Sumeru Fries",
+  "img": "https://images.openfoodfacts.org/images/products/890/168/812/0733/front_en.3.400.jpg",
+  "qty": "400g",
+  "cat": "grocery",
+  "price": 18,
+  "emoji": "🛒",
+  "desc": "Chhota packet lena tha. Bada le aaye.",
+  "addedOn": "2026-12-23"
+ },
+ {
+  "code": "0839423004223",
+  "brand": "Samrat",
+  "name": "Potato Chips Salted",
+  "img": "https://images.openfoodfacts.org/images/products/083/942/300/4223/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 13,
+  "emoji": "🍟",
+  "desc": "Namak, masala, aur zero pachtava.",
+  "addedOn": "2026-12-23"
  }
 ]
