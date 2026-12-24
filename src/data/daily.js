@@ -15613,5 +15613,77 @@ export default [
   "emoji": "🍟",
   "desc": "Namak, masala, aur zero pachtava.",
   "addedOn": "2026-12-23"
+ },
+ {
+  "code": "8901725013189",
+  "brand": "Bingo",
+  "name": "Original potato chips style chilli charged tomato",
+  "img": "https://images.openfoodfacts.org/images/products/890/172/501/3189/front_en.3.400.jpg",
+  "qty": "58.7g",
+  "cat": "grocery",
+  "price": 19,
+  "emoji": "🍟",
+  "desc": "Namak, masala, aur zero pachtava.",
+  "addedOn": "2026-12-24"
+ },
+ {
+  "code": "8906009504407",
+  "brand": "Chitale",
+  "name": "Pasteurised table butter",
+  "img": "https://images.openfoodfacts.org/images/products/890/600/950/4407/front_en.5.400.jpg",
+  "qty": "100g",
+  "cat": "grocery",
+  "price": 87,
+  "emoji": "🥛",
+  "desc": "Thoda zyada daal do. Kisi ko farak nahi padta.",
+  "addedOn": "2026-12-24"
+ },
+ {
+  "code": "8906117360346",
+  "brand": "Country Delight",
+  "name": "Country Delight Paneer",
+  "img": "https://images.openfoodfacts.org/images/products/890/611/736/0346/front_en.3.400.jpg",
+  "qty": "180g",
+  "cat": "snacks",
+  "price": 118,
+  "emoji": "🥛",
+  "desc": "Sabzi ka hero. Bina iske kuch nahi.",
+  "addedOn": "2026-12-24"
+ },
+ {
+  "code": "8901262150811",
+  "brand": "Amul",
+  "name": "Calci+ milk",
+  "img": "https://images.openfoodfacts.org/images/products/890/126/215/0811/front_en.19.400.jpg",
+  "qty": "1L",
+  "cat": "snacks",
+  "price": 110,
+  "emoji": "🥛",
+  "desc": "Fridge mein hona hi chahiye. Warna subah chai nahi.",
+  "addedOn": "2026-12-24"
+ },
+ {
+  "code": "8909106048294",
+  "brand": "Vaseline",
+  "name": "Cloud Soft Light Moisturiser Face & Body",
+  "img": "https://images.openbeautyfacts.org/images/products/890/910/604/8294/front_en.8.400.jpg",
+  "qty": "Std pack",
+  "cat": "beauty",
+  "price": 453,
+  "emoji": "💄",
+  "desc": "Sunday self-care ka regular.",
+  "addedOn": "2026-12-24"
+ },
+ {
+  "code": "8850080271492",
+  "brand": "Oriental Princess",
+  "name": "Ultra Fresh Maximum Protection Deodorant",
+  "img": "https://images.openbeautyfacts.org/images/products/885/008/027/1492/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "beauty",
+  "price": 176,
+  "emoji": "💄",
+  "desc": "Ek baar try karo, phir baat karenge.",
+  "addedOn": "2026-12-24"
  }
 ]
