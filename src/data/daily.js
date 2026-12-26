@@ -15805,5 +15805,101 @@ export default [
   "emoji": "💄",
   "desc": "Sunday self-care ka regular.",
   "addedOn": "2026-12-25"
+ },
+ {
+  "code": "8901576003063",
+  "brand": "Modern Kitchens",
+  "name": "Butter Murukku",
+  "img": "https://images.openfoodfacts.org/images/products/890/157/600/3063/front_en.5.400.jpg",
+  "qty": "150g",
+  "cat": "grocery",
+  "price": 18,
+  "emoji": "🥛",
+  "desc": "Ghar ki khushboo isi se aati hai.",
+  "addedOn": "2026-12-26"
+ },
+ {
+  "code": "8904063258533",
+  "brand": "Haldiram's",
+  "name": "Fun Wheels Spicy Chakkar",
+  "img": "https://images.openfoodfacts.org/images/products/890/406/325/8533/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 12,
+  "emoji": "🛒",
+  "desc": "Kirana list ka regular member.",
+  "addedOn": "2026-12-26"
+ },
+ {
+  "code": "8904071700536",
+  "brand": "Chheda's",
+  "name": "Salted Peanuts",
+  "img": "https://images.openfoodfacts.org/images/products/890/407/170/0536/front_en.4.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 33,
+  "emoji": "🌾",
+  "desc": "Zaroorat padegi. Aaj ya kal.",
+  "addedOn": "2026-12-26"
+ },
+ {
+  "code": "8904071700192",
+  "brand": "Chheda's",
+  "name": "Golden potato chips",
+  "img": "https://images.openfoodfacts.org/images/products/890/407/170/0192/front_en.17.400.jpg",
+  "qty": "170 g",
+  "cat": "grocery",
+  "price": 13,
+  "emoji": "🍟",
+  "desc": "Namak, masala, aur zero pachtava.",
+  "addedOn": "2026-12-26"
+ },
+ {
+  "code": "8901719130243",
+  "brand": "Parle",
+  "name": "Moong Dal",
+  "img": "https://images.openfoodfacts.org/images/products/890/171/913/0243/front_en.3.400.jpg",
+  "qty": "16g",
+  "cat": "grocery",
+  "price": 17,
+  "emoji": "🌾",
+  "desc": "Mahine ka rashan. Romance zero, zaroorat sau percent.",
+  "addedOn": "2026-12-26"
+ },
+ {
+  "code": "8901063142862",
+  "brand": "Britannia",
+  "name": "Nutri Choice Biscuits",
+  "img": "https://images.openfoodfacts.org/images/products/890/106/314/2862/front_en.5.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 29,
+  "emoji": "🍪",
+  "desc": "Dunk karo. Toota to aapki galti.",
+  "addedOn": "2026-12-26"
+ },
+ {
+  "code": "8901063367340",
+  "brand": "Gol Maal",
+  "name": "50 50 Biscuits",
+  "img": "https://images.openfoodfacts.org/images/products/890/106/336/7340/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 34,
+  "emoji": "🍪",
+  "desc": "Dunk karo. Toota to aapki galti.",
+  "addedOn": "2026-12-26"
+ },
+ {
+  "code": "8901063029453",
+  "brand": "Britannia",
+  "name": "Jimjam Pops",
+  "img": "https://images.openfoodfacts.org/images/products/890/106/302/9453/front_en.5.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 20,
+  "emoji": "🍯",
+  "desc": "Chai mein dubao, jaldi nikalo. Timing sab kuch hai.",
+  "addedOn": "2026-12-26"
  }
 ]
