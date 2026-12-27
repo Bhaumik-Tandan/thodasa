@@ -15901,5 +15901,113 @@ export default [
   "emoji": "🍯",
   "desc": "Chai mein dubao, jaldi nikalo. Timing sab kuch hai.",
   "addedOn": "2026-12-26"
+ },
+ {
+  "code": "8906151231862",
+  "brand": "Snackible",
+  "name": "Ragi Chips",
+  "img": "https://images.openfoodfacts.org/images/products/890/615/123/1862/front_en.3.400.jpg",
+  "qty": "55g",
+  "cat": "snacks",
+  "price": 32,
+  "emoji": "🍟",
+  "desc": "Chhota packet lena tha. Bada le aaye.",
+  "addedOn": "2026-12-27"
+ },
+ {
+  "code": "8906000610787",
+  "brand": "McCain",
+  "name": "Chilli Garlic Potato Bites",
+  "img": "https://images.openfoodfacts.org/images/products/890/600/061/0787/front_en.3.400.jpg",
+  "qty": "700 g",
+  "cat": "grocery",
+  "price": 31,
+  "emoji": "🛒",
+  "desc": "Ek haath packet, doosra remote. Set.",
+  "addedOn": "2026-12-27"
+ },
+ {
+  "code": "8901414035027",
+  "brand": "bikano",
+  "name": "Chatak Masala",
+  "img": "https://images.openfoodfacts.org/images/products/890/141/403/5027/front_en.3.400.jpg",
+  "qty": "75",
+  "cat": "grocery",
+  "price": 21,
+  "emoji": "🛒",
+  "desc": "Namak, masala, aur zero pachtava.",
+  "addedOn": "2026-12-27"
+ },
+ {
+  "code": "8901233030395",
+  "brand": "Cadbury",
+  "name": "Spready",
+  "img": "https://images.openfoodfacts.org/images/products/890/123/303/0395/front_en.7.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 18,
+  "emoji": "🍯",
+  "desc": "Fridge mein rakho. Thanda chocolate alag level hai.",
+  "addedOn": "2026-12-27"
+ },
+ {
+  "code": "8901262140065",
+  "brand": "Amul",
+  "name": "Lite Bread Spread",
+  "img": "https://images.openfoodfacts.org/images/products/890/126/214/0065/front_en.4.400.jpg",
+  "qty": "500 g",
+  "cat": "snacks",
+  "price": 35,
+  "emoji": "🍯",
+  "desc": "Thoda zyada daal do. Kisi ko farak nahi padta.",
+  "addedOn": "2026-12-27"
+ },
+ {
+  "code": "8906021924344",
+  "brand": "Apis",
+  "name": "Fruitilicious Fruit Blast Mixed Fruit Jam",
+  "img": "https://images.openfoodfacts.org/images/products/890/602/192/4344/front_en.18.400.jpg",
+  "qty": "450 g",
+  "cat": "grocery",
+  "price": 156,
+  "emoji": "🍯",
+  "desc": "Roti pe, bread pe, ya chamach se seedha.",
+  "addedOn": "2026-12-27"
+ },
+ {
+  "code": "8908000738287",
+  "brand": "Meriba",
+  "name": "Packaged Drinking Water",
+  "img": "https://images.openfoodfacts.org/images/products/890/800/073/8287/front_en.21.400.jpg",
+  "qty": "1 l",
+  "cat": "snacks",
+  "price": 195,
+  "emoji": "🥤",
+  "desc": "Bas paani hai. Par sahi waqt pe sona hai.",
+  "addedOn": "2026-12-27"
+ },
+ {
+  "code": "89008669",
+  "brand": "Nescafé",
+  "name": "Nescafe Gold",
+  "img": "https://images.openfoodfacts.org/images/products/000/008/900/8669/front_en.3.400.jpg",
+  "qty": "95g",
+  "cat": "snacks",
+  "price": 205,
+  "emoji": "🛒",
+  "desc": "Kadak, meethi, aur bilkul abhi.",
+  "addedOn": "2026-12-27"
+ },
+ {
+  "code": "8902519002006",
+  "brand": "Classmate",
+  "name": "Exercise book",
+  "img": "https://images.openproductsfacts.org/images/products/890/251/900/2006/front_en.5.400.jpg",
+  "qty": "Std pack",
+  "cat": "stationery",
+  "price": 53,
+  "emoji": "✏️",
+  "desc": "Har list yahin se shuru hoti hai.",
+  "addedOn": "2026-12-27"
  }
 ]
