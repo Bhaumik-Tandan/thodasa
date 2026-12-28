@@ -16009,5 +16009,77 @@ export default [
   "emoji": "✏️",
   "desc": "Har list yahin se shuru hoti hai.",
   "addedOn": "2026-12-27"
+ },
+ {
+  "code": "8904063253415",
+  "brand": "Haldiram's",
+  "name": "Roasted Chana Cracker Heeng Jeera",
+  "img": "https://images.openfoodfacts.org/images/products/890/406/325/3415/front_en.4.400.jpg",
+  "qty": "42 g",
+  "cat": "snacks",
+  "price": 38,
+  "emoji": "🛒",
+  "desc": "Kirana list ka regular member.",
+  "addedOn": "2026-12-28"
+ },
+ {
+  "code": "8908003249834",
+  "brand": "Akshayakalpa Organic",
+  "name": "Organic Plain Buttermilk",
+  "img": "https://images.openfoodfacts.org/images/products/890/800/324/9834/front_en.4.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 80,
+  "emoji": "🥛",
+  "desc": "Garmi mein isse behtar kuch nahi.",
+  "addedOn": "2026-12-28"
+ },
+ {
+  "code": "8901725013318",
+  "brand": "Aashirvaad",
+  "name": "Svasti Paneer Slices",
+  "img": "https://images.openfoodfacts.org/images/products/890/172/501/3318/front_en.11.400.jpg",
+  "qty": "200g",
+  "cat": "snacks",
+  "price": 142,
+  "emoji": "🥛",
+  "desc": "Tetra pack wala nostalgia.",
+  "addedOn": "2026-12-28"
+ },
+ {
+  "code": "8901262040020",
+  "brand": "Amul",
+  "name": "Amul shrikhand",
+  "img": "https://images.openfoodfacts.org/images/products/890/126/204/0020/front_en.8.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 47,
+  "emoji": "🛒",
+  "desc": "Ghar mein rakhne wali cheez.",
+  "addedOn": "2026-12-28"
+ },
+ {
+  "code": "8904352008634",
+  "brand": "Biotique",
+  "name": "Herbcolor 1N Natural Black Conditioning Hair Color",
+  "img": "https://images.openbeautyfacts.org/images/products/890/435/200/8634/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "beauty",
+  "price": 352,
+  "emoji": "💄",
+  "desc": "Glow ka shortcut. Sort of.",
+  "addedOn": "2026-12-28"
+ },
+ {
+  "code": "8906147700662",
+  "brand": "DOT & KEY",
+  "name": "Watermelon Cooling Sunscreen Aqua-Gel SPF 50+ PA++++",
+  "img": "https://images.openbeautyfacts.org/images/products/890/614/770/0662/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "beauty",
+  "price": 621,
+  "emoji": "💄",
+  "desc": "Dressing table pe jagah pakki.",
+  "addedOn": "2026-12-28"
  }
 ]
