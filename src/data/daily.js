@@ -16201,5 +16201,101 @@ export default [
   "emoji": "💄",
   "desc": "Ek baar try karo, phir baat karenge.",
   "addedOn": "2026-12-29"
+ },
+ {
+  "code": "8907892000540",
+  "brand": "Kwality Noodles",
+  "name": "Kab's Jackpot Korean Ramyun",
+  "img": "https://images.openfoodfacts.org/images/products/890/789/200/0540/front_en.3.400.jpg",
+  "qty": "105g",
+  "cat": "snacks",
+  "price": 14,
+  "emoji": "🛒",
+  "desc": "Do minute ka vaada. Paanch lagte hain. Chalta hai.",
+  "addedOn": "2026-12-30"
+ },
+ {
+  "code": "8906013030947",
+  "brand": "Wai Wai",
+  "name": "X-press Instant Noodles Vegetable Flavour 70g",
+  "img": "https://images.openfoodfacts.org/images/products/890/601/303/0947/front_en.8.400.jpg",
+  "qty": "70g packet",
+  "cat": "snacks",
+  "price": 17,
+  "emoji": "🍜",
+  "desc": "Extra masala daalo. Judge nobody.",
+  "addedOn": "2026-12-30"
+ },
+ {
+  "code": "8907892000823",
+  "brand": "Kwality Noodles",
+  "name": "Kab's Jackpot Korean Style Instant Noodles",
+  "img": "https://images.openfoodfacts.org/images/products/890/789/200/0823/front_en.3.400.jpg",
+  "qty": "105g",
+  "cat": "snacks",
+  "price": 32,
+  "emoji": "🍜",
+  "desc": "Raat ke barah baje ki bhookh ka jawab.",
+  "addedOn": "2026-12-30"
+ },
+ {
+  "code": "8909081007866",
+  "brand": "Bingo!",
+  "name": "Masala Massacre",
+  "img": "https://images.openfoodfacts.org/images/products/890/908/100/7866/front_en.3.400.jpg",
+  "qty": "45g",
+  "cat": "grocery",
+  "price": 38,
+  "emoji": "🛒",
+  "desc": "Chhota packet lena tha. Bada le aaye.",
+  "addedOn": "2026-12-30"
+ },
+ {
+  "code": "8906066702037",
+  "brand": "Kettle Studio",
+  "name": "Potato chips - Tandoori chicken tikka flavoured",
+  "img": "https://images.openfoodfacts.org/images/products/890/606/670/2037/front_en.3.400.jpg",
+  "qty": "30g",
+  "cat": "grocery",
+  "price": 30,
+  "emoji": "🍟",
+  "desc": "Crunch itna loud, poora ghar sun leta hai.",
+  "addedOn": "2026-12-30"
+ },
+ {
+  "code": "8908001246057",
+  "brand": "Crax",
+  "name": "Corn Rings Tangy Tomato",
+  "img": "https://images.openfoodfacts.org/images/products/890/800/124/6057/front_en.3.400.jpg",
+  "qty": "12g",
+  "cat": "snacks",
+  "price": 36,
+  "emoji": "🛒",
+  "desc": "Crunch itna loud, poora ghar sun leta hai.",
+  "addedOn": "2026-12-30"
+ },
+ {
+  "code": "8904043927428",
+  "brand": "Tata Sampann",
+  "name": "Chaat Masala",
+  "img": "https://images.openfoodfacts.org/images/products/890/404/392/7428/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 84,
+  "emoji": "🛒",
+  "desc": "Roz ki list mein chupke se aa jaata hai.",
+  "addedOn": "2026-12-30"
+ },
+ {
+  "code": "8902901065824",
+  "brand": "Good Life",
+  "name": "Cardamom (Elaichi)",
+  "img": "https://images.openfoodfacts.org/images/products/890/290/106/5824/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 24,
+  "emoji": "🛒",
+  "desc": "Roz ki list mein chupke se aa jaata hai.",
+  "addedOn": "2026-12-30"
  }
 ]
