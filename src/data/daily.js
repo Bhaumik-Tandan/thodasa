@@ -16297,5 +16297,113 @@ export default [
   "emoji": "🛒",
   "desc": "Roz ki list mein chupke se aa jaata hai.",
   "addedOn": "2026-12-30"
+ },
+ {
+  "code": "7622202329630",
+  "brand": "Cadbury",
+  "name": "Brownie",
+  "img": "https://images.openfoodfacts.org/images/products/762/220/232/9630/front_en.10.400.jpg",
+  "qty": "3 x 38g",
+  "cat": "snacks",
+  "price": 16,
+  "emoji": "🛒",
+  "desc": "Ek packet khatam hone tak pata bhi nahi chalta.",
+  "addedOn": "2026-12-31"
+ },
+ {
+  "code": "8906076133067",
+  "brand": "Baker's Dozen",
+  "name": "Zero Maida Donut Cake",
+  "img": "https://images.openfoodfacts.org/images/products/890/607/613/3067/front_en.5.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 12,
+  "emoji": "🛒",
+  "desc": "Guests ke liye rakha tha. Khud kha gaye.",
+  "addedOn": "2026-12-31"
+ },
+ {
+  "code": "8901393017908",
+  "brand": "fssai",
+  "name": "Mentos",
+  "img": "https://images.openfoodfacts.org/images/products/890/139/301/7908/front_en.3.400.jpg",
+  "qty": "28.6g",
+  "cat": "snacks",
+  "price": 10,
+  "emoji": "🛒",
+  "desc": "Kirana list ka regular member.",
+  "addedOn": "2026-12-31"
+ },
+ {
+  "code": "8908012586104",
+  "brand": "My kitchen",
+  "name": "Raw Peanut",
+  "img": "https://images.openfoodfacts.org/images/products/890/801/258/6104/front_en.3.400.jpg",
+  "qty": "500g",
+  "cat": "snacks",
+  "price": 91,
+  "emoji": "🛒",
+  "desc": "Ghar mein rakhne wali cheez.",
+  "addedOn": "2026-12-31"
+ },
+ {
+  "code": "8904424800333",
+  "brand": "Happilo",
+  "name": "Essentials - Cashew",
+  "img": "https://images.openfoodfacts.org/images/products/890/442/480/0333/front_en.5.400.jpg",
+  "qty": "500 g",
+  "cat": "snacks",
+  "price": 23,
+  "emoji": "🛒",
+  "desc": "Ghar mein rakhne wali cheez.",
+  "addedOn": "2026-12-31"
+ },
+ {
+  "code": "0603728851390",
+  "brand": "The Gourmet Jar",
+  "name": "Whole grain Mustard",
+  "img": "https://images.openfoodfacts.org/images/products/060/372/885/1390/front_en.3.400.jpg",
+  "qty": "170 g",
+  "cat": "grocery",
+  "price": 80,
+  "emoji": "🛒",
+  "desc": "Roti pe, bread pe, ya chamach se seedha.",
+  "addedOn": "2026-12-31"
+ },
+ {
+  "code": "8904120400882",
+  "brand": "Abbie’s",
+  "name": "American Yellow Mustard",
+  "img": "https://images.openfoodfacts.org/images/products/890/412/040/0882/front_en.3.400.jpg",
+  "qty": "255 g",
+  "cat": "grocery",
+  "price": 196,
+  "emoji": "🛒",
+  "desc": "Roti pe, bread pe, ya chamach se seedha.",
+  "addedOn": "2026-12-31"
+ },
+ {
+  "code": "8902901222876",
+  "brand": "Good Life",
+  "name": "Mustard Yellow",
+  "img": "https://images.openfoodfacts.org/images/products/890/290/122/2876/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 64,
+  "emoji": "🛒",
+  "desc": "Roti pe, bread pe, ya chamach se seedha.",
+  "addedOn": "2026-12-31"
+ },
+ {
+  "code": "8904258118055",
+  "brand": "Ambrane",
+  "name": "Type-C Rechargeable Batteries",
+  "img": "https://images.openproductsfacts.org/images/products/890/425/811/8055/front_en.3.400.jpg",
+  "qty": "2N",
+  "cat": "gadgets",
+  "price": 1529,
+  "emoji": "🔌",
+  "desc": "Chhota gadget, bada farq.",
+  "addedOn": "2026-12-31"
  }
 ]
