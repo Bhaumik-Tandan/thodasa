@@ -16525,5 +16525,101 @@ export default [
   "emoji": "💄",
   "desc": "Glow ka shortcut. Sort of.",
   "addedOn": "2027-01-01"
+ },
+ {
+  "code": "8901499025531",
+  "brand": "Kellogg's",
+  "name": "Kellogg's Muesli",
+  "img": "https://images.openfoodfacts.org/images/products/890/149/902/5531/front_en.3.400.jpg",
+  "qty": "400 g",
+  "cat": "grocery",
+  "price": 177,
+  "emoji": "🛒",
+  "desc": "Doodh daalo, do minute ruko, ho gaya.",
+  "addedOn": "2027-01-02"
+ },
+ {
+  "code": "8901499027610",
+  "brand": "Kellogg's",
+  "name": "Choco Millet Muesli",
+  "img": "https://images.openfoodfacts.org/images/products/890/149/902/7610/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 213,
+  "emoji": "🛒",
+  "desc": "Mood kharab ho to yahi kaam aata hai.",
+  "addedOn": "2027-01-02"
+ },
+ {
+  "code": "8901058003970",
+  "brand": "Nestlé",
+  "name": "Munch Crunchilicious Cereal",
+  "img": "https://images.openfoodfacts.org/images/products/890/105/800/3970/front_en.9.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 214,
+  "emoji": "🥣",
+  "desc": "Subah ki jaldi mein sabse aasan option.",
+  "addedOn": "2027-01-02"
+ },
+ {
+  "code": "8906149990887",
+  "brand": "Candzey",
+  "name": "Nimboo Masala",
+  "img": "https://images.openfoodfacts.org/images/products/890/614/999/0887/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "grocery",
+  "price": 15,
+  "emoji": "🛒",
+  "desc": "Ghar mein rakhne wali cheez.",
+  "addedOn": "2027-01-02"
+ },
+ {
+  "code": "8920059524000",
+  "brand": "CRISHLEY’S",
+  "name": "Coconut Toffee",
+  "img": "https://images.openfoodfacts.org/images/products/892/005/952/4000/front_en.3.400.jpg",
+  "qty": "Std pack",
+  "cat": "snacks",
+  "price": 24,
+  "emoji": "🍫",
+  "desc": "Fridge mein rakho. Thanda chocolate alag level hai.",
+  "addedOn": "2027-01-02"
+ },
+ {
+  "code": "6923634953136",
+  "brand": "Magic Pops",
+  "name": "Magic Pops",
+  "img": "https://images.openfoodfacts.org/images/products/692/363/495/3136/front_en.4.400.jpg",
+  "qty": "5.5g",
+  "cat": "snacks",
+  "price": 11,
+  "emoji": "🛒",
+  "desc": "Ghar mein rakhne wali cheez.",
+  "addedOn": "2027-01-02"
+ },
+ {
+  "code": "8901058010619",
+  "brand": "Maggi",
+  "name": "Cheese noodles",
+  "img": "https://images.openfoodfacts.org/images/products/890/105/801/0619/front_en.5.400.jpg",
+  "qty": "304g",
+  "cat": "snacks",
+  "price": 31,
+  "emoji": "🍜",
+  "desc": "Hostel survival kit ka item number one.",
+  "addedOn": "2027-01-02"
+ },
+ {
+  "code": "8908017962507",
+  "brand": "Wicked Gud",
+  "name": "Korean Cup Noodles",
+  "img": "https://images.openfoodfacts.org/images/products/890/801/796/2507/front_en.7.400.jpg",
+  "qty": "60g",
+  "cat": "snacks",
+  "price": 26,
+  "emoji": "🍜",
+  "desc": "Do minute ka vaada. Paanch lagte hain. Chalta hai.",
+  "addedOn": "2027-01-02"
  }
 ]
